@@ -75,7 +75,7 @@ function Tasks() {
 
         if (result.success) {
             handleCloseDeleteDialog();
-        }چگون
+        }
     };
 
     const handleSubmitForm = async (payload) => {
