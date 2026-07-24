@@ -1,0 +1,14 @@
+services:
+  frontend:
+    build: .
+    container_name: react_crud
+    ports:
+      - "3000:80"
+    restart: unless-stopped
+    networks:
+      - app_network
+
+networks:
+  app_network:
+    external: true
+    name: curd-task-app-network
